@@ -70,3 +70,5 @@ pkill -f "python.*start\.py"
 - 确保端口 5000 未被占用
 - 如果使用虚拟环境，请先激活：`source venv/bin/activate`
 
+
+
